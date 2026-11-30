@@ -8,3 +8,4 @@ Formato: `- Nome Apelido (@utilizador-github)`
 ---
 
 - Nome Apelido (@utilizador-github) — exemplo, não apagar
+gil silveira 30/11/26
