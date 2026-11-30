@@ -9,4 +9,4 @@ Formato: `- Nome Apelido (@utilizador-github)`
 
 - Nome Apelido (@utilizador-github) — exemplo, não apagar
 - Fábio Magalhães 30/11/2026
-                    
+- Yúrica cossa / Amanda Enoque 17:35
