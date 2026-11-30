@@ -3,8 +3,10 @@
 Uma linha por pessoa, no fim da lista, por ordem de chegada.
 Não apaguem nem alterem as linhas dos outros.
 
-Formato: `- Nome Apelido (@utilizador-github)
+Formato: `- Nome Apelido (@utilizador-github)`
+
 ---
 
 - Nome Apelido (@utilizador-github) — exemplo, não apagar
-> Yúrica cossa / Amanda Enoque 17:35
+- Fábio Magalhães 30/11/2026
+- Yúrica cossa / Amanda Enoque 17:35
