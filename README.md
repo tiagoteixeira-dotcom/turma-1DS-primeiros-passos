@@ -44,11 +44,7 @@ Corrijam no mesmo pull request e ele atualiza-se sozinho.
 ## Perguntas frequentes
 
 **Fiz asneira na minha cópia. Estraguei alguma coisa?**
-Não. O fork é vosso. Este repositório só muda quando um pull request for aprovado.
+Não. O fork (Clone, cópia) é vosso. Este repositório só muda quando um pull request for aprovado.
 
 **Já abri o pull request e quero corrigir uma coisa.**
-Editem outra vez o ficheiro no vosso fork. O pull request apanha a alteração sozinho.
-
-**Não encontro o botão do lápis.**
-Têm de ter a sessão iniciada na vossa conta do GitHub.
-Acrescenta o README com as instrucoes do pull request
+Editem outra vez o ficheiro no vosso fork (Clone, cópia) . O pull request apanha a alteração sozinho.
