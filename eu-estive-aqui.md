@@ -8,3 +8,5 @@ Formato: `- Nome Apelido (@utilizador-github)`
 ---
 
 - Nome Apelido (@utilizador-github) — exemplo, não apagar
+- Fábio Magalhães 30/11/2026
+                    
