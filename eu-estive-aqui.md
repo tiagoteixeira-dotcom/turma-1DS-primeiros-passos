@@ -8,4 +8,10 @@ Formato: `- Nome Apelido (@utilizador-github)`
 ---
 
 - Nome Apelido (@utilizador-github) — exemplo, não apagar
-Fernano Júnior-17:35
+- Fernano Júnior-17:35
+- Sofia Figueiredo 17:34
+- Alan WAsket 17:33
+- Eugénio Dionísio Chissano- 17:32-30/11/2026
+- gil silveira 30/11/26
+- Fábio Magalhães 30/11/2026
+- Yúrica cossa / Amanda Enoque 17:35
