@@ -22,7 +22,7 @@ funciona em quase todos os projetos abertos do mundo.
    fizerem toca neste original.
 4. Acrescentem **uma linha** no fim da lista, com o vosso nome. Não apaguem as dos outros.
 5. Em baixo, escrevam a mensagem de commit. Uma mensagem a sério:
-   `Acrescenta o nome de Ana Ribeiro à lista`, e não `alteracoes` nem `cenas`.
+   `Acrescenta o nome de Ana Ribeiro à lista`, e não `alteracoes` nem `cenas` NEM `cFSAGSDAG`
 6. Carreguem em *Propose changes* e, no ecrã seguinte, em *Create pull request*.
    No título ponham o vosso nome; na descrição, uma frase a dizer o que mudaram.
 7. Esperem. O pull request fica aberto até ser revisto.
